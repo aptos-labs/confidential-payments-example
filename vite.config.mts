@@ -2,7 +2,7 @@ import react from '@vitejs/plugin-react';
 
 import { NodeGlobalsPolyfillPlugin } from '@esbuild-plugins/node-globals-polyfill';
 import { NodeModulesPolyfillPlugin } from '@esbuild-plugins/node-modules-polyfill';
-import { nodePolyfills } from 'vite-plugin-node-polyfills';
+import nodePolyfills from 'rollup-plugin-polyfill-node';
 
 import * as fs from 'fs';
 import * as path from 'path';

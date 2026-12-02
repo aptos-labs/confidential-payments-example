@@ -8,7 +8,7 @@ overrides:
   '@aptos-labs/ts-sdk': 7.5.0
   '@expo/fingerprint>minimatch': '>=11.0.1'
   '@originjs/vite-plugin-commonjs>esbuild': '>=0.25.0'
-  cross-spawn: '>=7.0.6'
+  cross-spawn: '>=7.1.2'
   decode-uri-component: '>=0.5.1'
   glob@^13: '>=14.0.2'
   metro>image-size: '>=2.0.3'
@@ -6627,10 +6627,10 @@ packages:
         integrity: sha512-uKm5PU+MHTootlWEY+mZ4vvXoCn4fLQxT9dSc1sXVMSFkINTJVN8cAQROpwcKm8bJ/c7rgZVIBWzH5T78sNZZw==,
       }
 
-  cross-spawn@7.0.6:
+  cross-spawn@7.1.2:
     resolution:
       {
-        integrity: sha512-uV2QOWP2nWzsy2aMp8aRibhi9dlzF5Hgh5SHaB9OiTGEyDTiJJyx0uy51QXdyWbtAHNua4XJzUKca3OzKUd3vA==,
+        integrity: sha512-8BPK2r+sKWC8sDinRwLwrFMq2lXTBBwzYYEB9LiCznfMurOi4FOvQflq3XOLGG+HPdMSVpe+k/s96+AtDEOgPg==,
       }
     engines: { node: '>= 8' }
 
@@ -15098,7 +15098,7 @@ snapshots:
 
   '@expo/spawn-async@1.8.0':
     dependencies:
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
 
   '@expo/sudo-prompt@9.3.2': {}
 
@@ -16175,12 +16175,12 @@ snapshots:
 
   '@react-native/debugger-shell@0.83.4':
     dependencies:
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       fb-dotslash: 0.5.8
 
   '@react-native/debugger-shell@0.85.0':
     dependencies:
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       debug: 4.4.3
       fb-dotslash: 0.5.8
     transitivePeerDependencies:
@@ -19022,7 +19022,7 @@ snapshots:
     transitivePeerDependencies:
       - encoding
 
-  cross-spawn@7.0.6:
+  cross-spawn@7.1.2:
     dependencies:
       path-key: 3.1.1
       shebang-command: 2.0.0
@@ -19241,7 +19241,7 @@ snapshots:
 
   dotenv-cli@8.0.0:
     dependencies:
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       dotenv: 16.6.1
       dotenv-expand: 10.0.0
       minimist: 1.2.8
@@ -19662,7 +19662,7 @@ snapshots:
       '@types/estree': 1.0.10
       ajv: 6.15.0
       chalk: 4.1.2
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       debug: 4.4.3
       escape-string-regexp: 4.0.0
       eslint-scope: 8.4.0
@@ -19777,7 +19777,7 @@ snapshots:
 
   execa@0.8.0:
     dependencies:
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       get-stream: 3.0.0
       is-stream: 1.1.0
       npm-run-path: 2.0.2

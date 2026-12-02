@@ -146,7 +146,7 @@
       "@aptos-labs/ts-sdk": "7.5.0",
       "@expo/fingerprint>minimatch": ">=11.0.1",
       "@originjs/vite-plugin-commonjs>esbuild": ">=0.25.0",
-      "cross-spawn": ">=7.0.6",
+      "cross-spawn": ">=7.1.2",
       "decode-uri-component": ">=0.5.1",
       "glob@^13": ">=14.0.2",
       "metro>image-size": ">=2.0.3",

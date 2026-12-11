@@ -5,7 +5,7 @@ settings:
   excludeLinksFromLockfile: false
 
 overrides:
-  '@aptos-labs/ts-sdk': ^8.0.1
+  '@aptos-labs/ts-sdk': ^8.0.2
   '@expo/fingerprint>minimatch': '>=11.0.1'
   '@originjs/vite-plugin-commonjs>esbuild': '>=0.25.0'
   cross-spawn: '>=7.1.2'
@@ -23,13 +23,13 @@ importers:
     dependencies:
       '@aptos-labs/confidential-asset':
         specifier: ^2.3.0
-        version: 2.3.0(@aptos-labs/ts-sdk@8.0.1(@aptos-labs/aptos-cli@3.0.1))(expo@55.0.12)(react-native@0.85.0(@babel/core@7.29.13)(@types/react@18.3.31)(bufferutil@4.2.0)(react@18.3.1)(utf-8-validate@5.0.10))(react@18.3.1)
+        version: 2.3.0(@aptos-labs/ts-sdk@8.0.2(@aptos-labs/aptos-cli@3.0.1))(expo@55.0.12)(react-native@0.85.0(@babel/core@7.29.13)(@types/react@18.3.31)(bufferutil@4.2.0)(react@18.3.1)(utf-8-validate@5.0.10))(react@18.3.1)
       '@aptos-labs/gas-station-client':
         specifier: ^2.0.3
         version: 2.0.3(@aptos-labs/aptos-cli@3.0.1)
       '@aptos-labs/ts-sdk':
-        specifier: ^8.0.1
-        version: 8.0.1(@aptos-labs/aptos-cli@3.0.1)
+        specifier: ^8.0.2
+        version: 8.0.2(@aptos-labs/aptos-cli@3.0.1)
       '@distributedlab/tools':
         specifier: 1.0.0-rc.17
         version: 1.0.0-rc.17
@@ -431,7 +431,7 @@ packages:
       }
     engines: { node: '>=22.0.0' }
     peerDependencies:
-      '@aptos-labs/ts-sdk': ^8.0.1
+      '@aptos-labs/ts-sdk': ^8.0.2
 
   '@aptos-labs/gas-station-client@2.0.3':
     resolution:
@@ -439,10 +439,10 @@ packages:
         integrity: sha512-zKy/gy6rHE9q9+58Oi+AjLukv1rGhVopAlBreil5TDvjVZvpIV4S05cXSRBVgo1UK7c+ClrXgKqCFgGn/q7udg==,
       }
 
-  '@aptos-labs/ts-sdk@8.0.1':
+  '@aptos-labs/ts-sdk@8.0.2':
     resolution:
       {
-        integrity: sha512-1rL8WPZMZlh/IAz1tPoHDvgVUOu14sp7tezzkIm7kmDV3nz9kEVwxRulmZcpv/XNBR004YsueqOcaSZsiPy2pw==,
+        integrity: sha512-4v3Sd1OZ4gtgJkW3TwYIy/HylBxkOiuu8wR0Z5btjgIAOPy5gWkuQ3SQDa86fmkLWr7vzeRvfze2JOXPZvFp2A==,
       }
     engines: { node: '>=22.0.0' }
     peerDependencies:
@@ -2568,17 +2568,17 @@ packages:
       }
     engines: { node: ^14.21.3 || >=16 }
 
-  '@noble/curves@2.0.1':
-    resolution:
-      {
-        integrity: sha512-vs1Az2OOTBiP4q0pwjW5aF0xp9n4MxVrmkFBxc6EKZc6ddYx5gaZiAsZoq0uRRXWbi3AT/sBqn05eRPtn1JCPw==,
-      }
-    engines: { node: '>= 20.19.0' }
-
   '@noble/curves@2.4.0':
     resolution:
       {
         integrity: sha512-P4/62zrgfH33CneE3Dn4WhJVA22YUU0eR51wKIan4NVRvwsA0YnPTwWGpNbpuacSujmSFLvyzpyuR30+fbq2Ew==,
+      }
+    engines: { node: '>= 20.19.0' }
+
+  '@noble/curves@2.5.0':
+    resolution:
+      {
+        integrity: sha512-5PmvPl+TYtKIANX9oGbLxmwjRI2LDwO4jtu5KdHZxm+jVKpRcs8BGlBj3kZjIPkYnVMyEzEzdSXHtsuhcMuidQ==,
       }
     engines: { node: '>= 20.19.0' }
 
@@ -2630,13 +2630,6 @@ packages:
       }
     engines: { node: ^14.21.3 || >=16 }
 
-  '@noble/hashes@2.0.1':
-    resolution:
-      {
-        integrity: sha512-XlOlEbQcE9fmuXxrVTXCTlG2nlRXa9Rj3rr5Ue/+tX+nmkgbX720YHh0VR3hBF9xDvwnb8D2shVGOwNx+ulArw==,
-      }
-    engines: { node: '>= 20.19.0' }
-
   '@noble/hashes@2.4.0':
     resolution:
       {
@@ -2644,10 +2637,17 @@ packages:
       }
     engines: { node: '>= 20.19.0' }
 
-  '@noble/post-quantum@0.5.4':
+  '@noble/hashes@2.5.0':
     resolution:
       {
-        integrity: sha512-leww0zzIirrvwaYMPI9fj6aRIlA/c6Y0/lifQQ1YOOyHEr0MNH3yYpjXeiVG+tWdPps4XxGclFWX2INPO3Yo5w==,
+        integrity: sha512-SJV8dKyHXdSX3YveupF9LGoP5fzCZVsB0uC9m30zc0b3/K6yElQq4VKAaCnw06yr2/sznoE7FrBBFRVtiUi7nA==,
+      }
+    engines: { node: '>= 20.19.0' }
+
+  '@noble/post-quantum@0.8.0':
+    resolution:
+      {
+        integrity: sha512-9ce7fJde2iItyW7zUS4GH3d3xhOshmLs9+a7Lv1nKyNELuLs0ylq9+wT6ASuERGjac0wH0MqaNlMcCAJRDYAtw==,
       }
     engines: { node: '>= 20.19.0' }
 
@@ -13937,10 +13937,10 @@ snapshots:
       react: 18.3.1
       react-native: 0.85.0(@babel/core@7.29.13)(@types/react@18.3.31)(bufferutil@4.2.0)(react@18.3.1)(utf-8-validate@5.0.10)
 
-  '@aptos-labs/confidential-asset@2.3.0(@aptos-labs/ts-sdk@8.0.1(@aptos-labs/aptos-cli@3.0.1))(expo@55.0.12)(react-native@0.85.0(@babel/core@7.29.13)(@types/react@18.3.31)(bufferutil@4.2.0)(react@18.3.1)(utf-8-validate@5.0.10))(react@18.3.1)':
+  '@aptos-labs/confidential-asset@2.3.0(@aptos-labs/ts-sdk@8.0.2(@aptos-labs/aptos-cli@3.0.1))(expo@55.0.12)(react-native@0.85.0(@babel/core@7.29.13)(@types/react@18.3.31)(bufferutil@4.2.0)(react@18.3.1)(utf-8-validate@5.0.10))(react@18.3.1)':
     dependencies:
       '@aptos-labs/confidential-asset-bindings': 1.1.2(expo@55.0.12)(react-native@0.85.0(@babel/core@7.29.13)(@types/react@18.3.31)(bufferutil@4.2.0)(react@18.3.1)(utf-8-validate@5.0.10))(react@18.3.1)
-      '@aptos-labs/ts-sdk': 8.0.1(@aptos-labs/aptos-cli@3.0.1)
+      '@aptos-labs/ts-sdk': 8.0.2(@aptos-labs/aptos-cli@3.0.1)
       '@noble/ciphers': 2.4.0
       '@noble/curves': 2.4.0
       '@noble/hashes': 2.4.0
@@ -13951,17 +13951,17 @@ snapshots:
 
   '@aptos-labs/gas-station-client@2.0.3(@aptos-labs/aptos-cli@3.0.1)':
     dependencies:
-      '@aptos-labs/ts-sdk': 8.0.1(@aptos-labs/aptos-cli@3.0.1)
+      '@aptos-labs/ts-sdk': 8.0.2(@aptos-labs/aptos-cli@3.0.1)
     transitivePeerDependencies:
       - '@aptos-labs/aptos-cli'
 
-  '@aptos-labs/ts-sdk@8.0.1(@aptos-labs/aptos-cli@3.0.1)':
+  '@aptos-labs/ts-sdk@8.0.2(@aptos-labs/aptos-cli@3.0.1)':
     dependencies:
       '@aptos-labs/aptos-client': 4.1.0
       '@noble/ciphers': 2.4.0
-      '@noble/curves': 2.4.0
-      '@noble/hashes': 2.4.0
-      '@noble/post-quantum': 0.5.4
+      '@noble/curves': 2.5.0
+      '@noble/hashes': 2.5.0
+      '@noble/post-quantum': 0.8.0
       '@scure/bip32': 2.4.0
       '@scure/bip39': 2.4.0
       eventemitter3: 5.0.4
@@ -15624,13 +15624,13 @@ snapshots:
     dependencies:
       '@noble/hashes': 1.8.0
 
-  '@noble/curves@2.0.1':
-    dependencies:
-      '@noble/hashes': 2.0.1
-
   '@noble/curves@2.4.0':
     dependencies:
       '@noble/hashes': 2.4.0
+
+  '@noble/curves@2.5.0':
+    dependencies:
+      '@noble/hashes': 2.5.0
 
   '@noble/ed25519@2.3.0': {}
 
@@ -15646,14 +15646,14 @@ snapshots:
 
   '@noble/hashes@1.8.0': {}
 
-  '@noble/hashes@2.0.1': {}
-
   '@noble/hashes@2.4.0': {}
 
-  '@noble/post-quantum@0.5.4':
+  '@noble/hashes@2.5.0': {}
+
+  '@noble/post-quantum@0.8.0':
     dependencies:
-      '@noble/curves': 2.0.1
-      '@noble/hashes': 2.0.1
+      '@noble/curves': 2.5.0
+      '@noble/hashes': 2.5.0
 
   '@nodelib/fs.scandir@2.1.5':
     dependencies:
